@@ -1,0 +1,27 @@
+# Virtual environments
+kokoro/
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Output files
+output/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# Audio/Media files
+*.wav
+*.mp3
+*.mp4
